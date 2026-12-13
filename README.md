@@ -6,7 +6,7 @@
 
 - 🌱 Busco ayuda con **arquitectura de datos**
 
-- 👯 I’m looking to collaborate on **Modelos de Riesgo Crediticio y automatización de reportes financieros**
+- 👯 Estoy buscando realizar **Modelos de Riesgo Crediticio y automatización de reportes financieros**
 
 - 🤝 Busco colaborar en **Proyectos de análisis financiero, automatización ETL y dashboards ejecutivos**
 
