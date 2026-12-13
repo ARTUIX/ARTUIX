@@ -13,7 +13,3 @@
 - 💬 Preguntame sobre **SQL, Power BI, Python, Power Query y análisis financiero**
 
 - 📫 Cómo contactarme **martina.pereyra9325@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
